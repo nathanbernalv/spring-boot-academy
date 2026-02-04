@@ -1,0 +1,6 @@
+C:\Dev\spring-boot-academy\spring-boot-academy\lab\42-security-rest\src\main\java\accounts\web\AccountController.java
+C:\Dev\spring-boot-academy\spring-boot-academy\lab\42-security-rest\src\main\java\accounts\security\CustomUserDetailsService.java
+C:\Dev\spring-boot-academy\spring-boot-academy\lab\42-security-rest\src\main\java\accounts\security\CustomAuthenticationProvider.java
+C:\Dev\spring-boot-academy\spring-boot-academy\lab\42-security-rest\src\main\java\accounts\services\AccountService.java
+C:\Dev\spring-boot-academy\spring-boot-academy\lab\42-security-rest\src\main\java\config\RestSecurityConfig.java
+C:\Dev\spring-boot-academy\spring-boot-academy\lab\42-security-rest\src\main\java\accounts\RestWsApplication.java
